@@ -113,6 +113,8 @@ python scripts/build_registry.py
 
 - `version` と `snapshot_date` を `registry.json` で更新する
 - READMEの更新履歴に版を1行追加する（版・日付・連結した附件・行数）
+- （2026年12月27日追記）<br>
+  READMEの日英両方で、冒頭のバッジ（`Last Updated` の日付と `Data` の件数）を直す
 - 本文で件数・分布に触れる箇所は、**（YYYY年M月D日追記）を前置して追記し、元の記述は残す**
 - `llms.txt` の件数を更新する
 

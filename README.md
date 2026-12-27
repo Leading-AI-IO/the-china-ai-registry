@@ -6,7 +6,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Language](https://img.shields.io/badge/Language-Japanese%20%7C%20English-blue)](docs/)
 [![Data](https://img.shields.io/badge/Data-1%2C245%20filings%20%7C%20955%20registrations-orange)](data/)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--22-brightgreen)](https://github.com/Leading-AI-IO/the-china-ai-registry/releases)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--27-brightgreen)](https://github.com/Leading-AI-IO/the-china-ai-registry/releases)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24429941.svg)](https://doi.org/10.5281/zenodo.24429941)
 
 <p align="left">
@@ -204,6 +204,7 @@ v1.3から、本書が連結した名簿を、機械で読めるデータとし�
 | — | 2026-11-22 | v1.3.1のDOIを `CITATION.cff` とREADMEに記載（版のDOI 10.5281/zenodo.24429942、全版のDOI 10.5281/zenodo.24429941）。DOIはReleaseの後でしか分からないため、Zenodoに保存された版のファイルには含まれない |
 | — | 2026-11-22 | v1.3.1の写しを、Hugging Faceのデータセット（`Leading-AI-IO/the-china-ai-registry`）として公開。データと本文は変更なし。正本はこのリポジトリのまま |
 | **v1.4** | 2026-12-27 | 新しい附件はない（名簿の行はv1.3と同じ）。第4章の業種別の事例と属地の分布を、附件1〜14のデータで数え直した。附件1・4〜10の公告を原本で確認して `sources` に記録し、附件8の登記の件数の食い違い（公告35件・附件43行）を記録した。2026年7月15日の端末側7件の個別の公告を記録した。訂正：AnthropicのS-1から売上原価と研究開発費の区分を読み取れないという記述（第6章ほか）、外資の備案を6社とした記述（第8章）、STEPX Neoの発売（第5章）。第6章に、Anthropicの最終目論見書（2026年11月18日付）を追記した |
+| — | 2026-12-27 | v1.4のDOIを `CITATION.cff`・README・`llms.txt` に記載（版のDOI 10.5281/zenodo.25684145）。DOIはReleaseの後でしか分からないため、Zenodoに保存された版のファイルには含まれない |
 
 ---
 

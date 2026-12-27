@@ -5,7 +5,7 @@
 [![License: CC BY 4.0](https://img.shields.io/badge/License-CC%20BY%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by/4.0/)
 [![Language](https://img.shields.io/badge/Language-Japanese%20%7C%20English-blue)](docs/)
 [![Data](https://img.shields.io/badge/Data-1%2C245%20filings%20%7C%20955%20registrations-orange)](data/)
-[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--11--22-brightgreen)](https://github.com/Leading-AI-IO/the-china-ai-registry/releases)
+[![Last Updated](https://img.shields.io/badge/Last%20Updated-2026--12--27-brightgreen)](https://github.com/Leading-AI-IO/the-china-ai-registry/releases)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24429941.svg)](https://doi.org/10.5281/zenodo.24429941)
 
 <p align="left">
@@ -187,6 +187,7 @@ Note that the opening line ("under 1%") requires no update as the denominator gr
 | — | 2026-11-22 | Recorded the DOIs of v1.3.1 in `CITATION.cff` and the README (version DOI 10.5281/zenodo.24429942; DOI for all versions 10.5281/zenodo.24429941). A DOI is known only after the Release, so it is not contained in the archived files of the version |
 | — | 2026-11-22 | Published a copy of v1.3.1 as a dataset on Hugging Face (`Leading-AI-IO/the-china-ai-registry`). The data and text are unchanged; this repository remains canonical |
 | **v1.4** | 2026-12-27 | No new attachment (registry rows are the same as v1.3). Recounted the industry cases and jurisdiction distribution in Chapter 4 with Attachments 1–14. Confirmed the notices for Attachments 1 and 4–10 at source and recorded them in `sources`, with one mismatch in Attachment 8 registrations (35 in the notice, 43 rows). Recorded the separate notice of 15 July 2026 on seven on-device services. Corrections: the statement that cost of revenue and R&D cannot be read from Anthropic's S-1 (Chapter 6 and elsewhere), the count of six foreign companies (Chapter 8), and the start of STEPX Neo sales (Chapter 5). Added Anthropic's final prospectus dated 18 November 2026 to Chapter 6 |
+| — | 2026-12-27 | Recorded the DOI of v1.4 in `CITATION.cff`, the README and `llms.txt` (version DOI 10.5281/zenodo.25684145). A DOI is known only after the Release, so it is not contained in the archived files of the version |
 
 ---
 

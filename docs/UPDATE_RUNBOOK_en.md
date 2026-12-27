@@ -53,6 +53,8 @@ The working tree must be clean, the key-file search must print nothing, and pdfp
    If the counts differ from the notice, do not add or drop rows. Record the difference as `COUNT_MISMATCH_WITH_NOTICE` in the attachment's `observations`, then re-run
 4. **Check the new rows by eye** against the PDF: the first and last three rows, every row with an observation code, and rows on either side of a page break
 5. **Update the body and README.** Bump `version` and `snapshot_date`, add a line to the README history, and add dated notes wherever the body cites counts or distributions, leaving the original text in place. Update `llms.txt`
+   (Added on December 27, 2026)<br>
+   In both READMEs, update the badges at the top (the `Last Updated` date and the `Data` counts).
 6. **Commit, sign and push:**
    ```powershell
    git add data/registry.json data/filings.csv data/filings_on_device.csv data/filings_anthropomorphic.csv data/registrations.csv data/filing_changes.csv data/sources.csv README.md README_en.md llms.txt docs/jp/the-china-ai-registry_JP.md docs/en/the-china-ai-registry_EN.md
