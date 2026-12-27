@@ -14,6 +14,8 @@ The registry records **every row listed in the attachments** to the notices "Gen
 - Only rows printed in an attachment PDF are admitted. No row is created from press reports, provincial cyberspace offices, or company announcements
 - Each attachment is a delta, not a cumulative list (Chapter 1). The full population exists only when attachments are joined in order from Attachment 1
 - No row is created from a notice that carries no serial numbers (e.g., the notice of 23 September 2026 on three on-device services, whose details are an image). Such notices are recorded in `separate_notices` in `registry.json`, and the services are admitted as rows of a later attachment if they appear there with serial numbers
+  (Added on December 27, 2026)<br/>
+  The table in the image of a separate notice may carry numbers internal to that notice (seven services on 15 July 2026, three on 23 September 2026). They are not serial numbers of the attachment series, so the treatment is the same
 
 ## 2. Tables (one per serial-number series)
 

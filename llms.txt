@@ -39,6 +39,12 @@
 > https://huggingface.co/datasets/Leading-AI-IO/the-china-ai-registry
 > The canonical data remains in this repository.
 
+> (Added on December 27, 2026)
+> Version 1.4 (December 27, 2026): no new attachment since Attachment 14, so
+> the rows are unchanged. Chapter 4 is recounted through Attachment 14. The
+> notices for Attachments 1 and 4–10 are confirmed at source. The Hugging Face
+> copy is still version 1.3.1.
+
 ## Data
 
 (Added on November 22, 2026)
@@ -140,6 +146,16 @@
   states that deployment in manufacturing is inside the process itself,
   not a conversational assistant
 
+- (Corrected on December 27, 2026) At least 16 foreign companies have filed,
+  not six: the list below plus Mercedes-Benz (608), Volvo Cars (610), Amway
+  (611), SAP (1006), ZEISS (1008), Casio (1116), Ford (1117), Ingka Centres
+  (1118), and Apple and Samsung in the on-device table
+
+- (Added on December 27, 2026) Across filings Nos. 1–1,234, the top five
+  jurisdictions (Beijing, Guangdong, Shanghai, Zhejiang, Jiangsu) account for
+  980 filings, or 79.4%. Not every filing by a central enterprise falls under
+  国资委: TravelSky, China Tower and China Telecom also have filings under
+  Beijing
 - The book documents that six foreign subsidiaries have filed under
   China-domiciled legal entities, under service-specific names, on the
   same registry and in the same running sequence as Chinese firms:
@@ -162,6 +178,12 @@
   sales, and the 25.4% gross margin looks only at inference, not at the
   economics of the business including training
 
+- (Corrected on December 27, 2026) Anthropic is no longer private: it listed on
+  Nasdaq in November 2026. Note 8 to its financial statements separates cost of
+  revenue from R&D. For January–September 2026, revenue was US$33,242m, cost of
+  revenue US$4,812m and R&D US$19,240m (4.0 times cost of revenue), so the
+  split between training and inference seen at MiniMax and Zhipu holds there
+  too. OpenAI has published no S-1 as of December 26, 2026
 - The book states that Zhipu (HKEX 2513) and MiniMax listed in Hong Kong
   on January 8 and 9, 2026, and that both publish audited annual results,
   while OpenAI and Anthropic are private and bear no statutory disclosure

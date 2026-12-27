@@ -63,6 +63,12 @@
 > The central state-owned enterprises under 国资委 number 15, with 16 filings,
 > recounted with the v1.3 data (Attachments 1–14), not eleven.
 >
+> (Added and corrected on December 27, 2026)<br>
+> No new attachment has been published as of 27 December 2026. The statement above that this split
+> cannot be read from Anthropic's S-1 was wrong: Note 8 to the S-1 separates cost of revenue from R&D.
+> Anthropic listed in November 2026, and its R&D for January–September 2026 was 4.0 times cost of revenue.
+> At least 16 foreign companies have filed, not six.
+>
 > **Disclosure**: The author has no commercial relationship with any Chinese
 > government agency, AI company, or semiconductor firm, and receives no funding
 > from any of them. This is independent analysis. Government notices are treated
@@ -92,7 +98,13 @@ On 23 September 2026, the CAC announced, separately from its bimonthly notices, 
 (Added on November 22, 2026)<br>
 On 20 November 2026, the CAC published the notice for September–October 2026. It added 133 filings and 224 registrations, bringing the cumulative totals as of 31 October 2026 to **1,245 filings and 955 registrations**. From Attachment 13 (July–August 2026), filings of services that run on the smartphone itself appear in a separate table; Attachment 14 (September–October 2026) adds a table of filings for anthropomorphic-interaction (拟人化互动) services and a table of changes to filing information. The three on-device services announced separately on 23 September appear in Attachment 14's on-device table as Nos. 8–10. This book has joined Attachments 1–14 and published them as data in v1.3 (see "Data" below). The industry and jurisdiction distributions in Chapter 4 have not yet been recounted.
 
+(Added on December 27, 2026)<br>
+No new attachment has been published as of 27 December 2026; the latest is Attachment 14. In v1.4, the industry cases and the jurisdiction distribution in Chapter 4 were recounted with the data through Attachment 14. The top five jurisdictions account for 980 filings, or 79.4%.
+
 What is on it? **Converter control in a steel mill** (Hebei Yongyang Special Steel). **Mine safety management**. **A water utility's call centre** (Beijing Waterworks Group). **A municipal hotline** (the Beijing Citizen Hotline Service Center's "12345 agent"). **Pressure-ulcer management** (Jiangsu Province Hospital's "PressGuard"). **Disaster response** (two filings by the Big Data Center of the Ministry of Emergency Management). Backbone enterprises in oil, gas pipelines, electric power, aviation, logistics and aluminium have filed their own large models. **Not a conversational assistant, and not internal document search — processes and public services themselves.**
+
+(Corrected on December 27, 2026)<br>
+The six companies in the next paragraph are only part of the list. Mercedes-Benz, Volvo Cars and Amway are in Attachment 8, and SAP, ZEISS, Casio, Ford and others in Attachments 13 and 14, making at least 16 (see the correction in Chapter 8).
 
 Foreign companies are on the same list. **Tesla Shanghai** (No. 843), **IKEA China** (No. 825), **Siemens China** (No. 674), **Coca-Cola Shanghai** (No. 877), **BMW China** (No. 912), **ASUS Shanghai** (No. 823) — in the same column structure, in the same running sequence as Chinese firms. For companies with China operations, this is directly a body of precedent.
 
@@ -100,6 +112,9 @@ So why do only ten or so companies appear in the articles? Not because of qualit
 
 (Corrected on November 22, 2026)<br>
 In the next paragraph, "Twelve such filings span eleven enterprises" should read 16 filings by 15 enterprises, recounted with the v1.3 data (Attachments 1–14). Attachments 10 and 11 add China Coal Technology & Engineering Group, Dongfeng Motor Corporation, China Electrical Equipment Group and China Tower.
+
+(Corrected on December 27, 2026)<br>
+The numbering rule has no exceptions, but not every filing by a central enterprise falls under 国资委: China Tower and China Telecom also have filings under Beijing (see the addendum to Chapter 4).
 
 The basis of classification also sits on the authorities' side. The jurisdiction column holds one entry that is not geographic: **国资委**, the State-owned Assets Supervision and Administration Commission. Rows carrying it have filing numbers beginning, without exception, with `ZhongYangQiYe-`. Twelve such filings span eleven enterprises: CNPC, PipeChina, the China Electric Power Research Institute, CETC, Chinalco, China Energy Investment Corporation and others.
 
@@ -109,6 +124,9 @@ And on disclosure, the common account is inverted. **Zhipu (HKEX 2513) and MiniM
 
 (Added on November 6, 2026)<br>
 In the interim announcements of August 2026, R&D was 3.1 times cost of sales at MiniMax and 3.0 times at Zhipu AI (Z.ai); both record part of their compute cost in R&D. Within six months, Zhipu shifted to a structure in which cloud deployment (open platform and API) accounts for 86.5% of revenue. Anthropic published its S-1 on October 26, 2026, but its expenses are presented by nature, and the split between training and inference cannot be read from it.
+
+(Corrected on December 27, 2026)<br>
+The last sentence above is wrong. Note 8 to Anthropic's S-1 separates cost of revenue from R&D. Anthropic listed in November 2026, and its R&D for January–September 2026 was 4.0 times cost of revenue. **The two-way split of compute cost holds at Anthropic too** (see the addendum to Chapter 6).
 
 **There are three things a reader can take away.** (1) Chapter 4 organises the 988 by industry so you can **look up deployment cases in your own sector at the level of company and model name**. (2) Chapter 8 draws **precedents for entering the Chinese market** from the six foreign subsidiaries. (3) Chapter 6 **reads the economics of an AI business in audited real figures**.
 
@@ -168,6 +186,7 @@ Note that the opening line ("under 1%") requires no update as the denominator gr
 | **v1.3.1** | 2026-11-22 | Added citation files (`CITATION.cff`, `.zenodo.json`) so that the version can be archived on Zenodo with a DOI. Text and data are identical to v1.3 (the version in `data/registry.json` remains 1.3). Added Section 6 (archiving versions and DOIs) to the update runbook. Recounting the Chapter 4 distributions is left to the next version (v1.4) |
 | — | 2026-11-22 | Recorded the DOIs of v1.3.1 in `CITATION.cff` and the README (version DOI 10.5281/zenodo.24429942; DOI for all versions 10.5281/zenodo.24429941). A DOI is known only after the Release, so it is not contained in the archived files of the version |
 | — | 2026-11-22 | Published a copy of v1.3.1 as a dataset on Hugging Face (`Leading-AI-IO/the-china-ai-registry`). The data and text are unchanged; this repository remains canonical |
+| **v1.4** | 2026-12-27 | No new attachment (registry rows are the same as v1.3). Recounted the industry cases and jurisdiction distribution in Chapter 4 with Attachments 1–14. Confirmed the notices for Attachments 1 and 4–10 at source and recorded them in `sources`, with one mismatch in Attachment 8 registrations (35 in the notice, 43 rows). Recorded the separate notice of 15 July 2026 on seven on-device services. Corrections: the statement that cost of revenue and R&D cannot be read from Anthropic's S-1 (Chapter 6 and elsewhere), the count of six foreign companies (Chapter 8), and the start of STEPX Neo sales (Chapter 5). Added Anthropic's final prospectus dated 18 November 2026 to Chapter 6 |
 
 ---
 

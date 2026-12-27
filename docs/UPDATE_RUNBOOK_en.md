@@ -5,6 +5,7 @@ This file is public. Only the author writes to the registry, and this runbook le
 **Repository**: `https://github.com/Leading-AI-IO/the-china-ai-registry`
 **Signing key**: `3DD95BA9EC194524` (`Satoshi Yamauchi <s3atoshi@gmail.com>`, ed25519), the same key as `the-ai-forecast-registry` and `the-japan-breach-registry-2026`. No private key is included here.
 **Last updated**: 2026-11-22 (v1.3, Attachments 1–14 connected: 1,234 filings, 10 on-device filings, 1 anthropomorphic-interaction filing, 955 registrations, 1 filing change)
+(Added on December 27, 2026) v1.4: no new attachment; row counts are the same as v1.3
 
 ---
 
@@ -107,3 +108,13 @@ From v1.3.1, versions are archived on Zenodo with a DOI. Through the GitHub–Ze
 - Every row the body cites by serial number (filings 2, 20, 152, 625, 673, 674, 685, 823, 825, 843, 877, 908, 912, 979, 980; registrations 539, 569, 584) matched the body
 - All source problems disclosed in Chapter 1 (ordering of Nos. 107–112 in Attachment 1, column shift at Nos. 340–345 in Attachment 5, the stray 司 at No. 414 in Attachment 6) were caught by observation codes. Also recorded: the stray 司 at No. 368 in Attachment 6, number prefixes of filing 184 and registration 26, and whitespace inside numbers (8 filings, 1 registration)
 - The author's spot check takes place before committing
+
+## Appendix 2: record of v1.4 (27 December 2026)
+
+(Added on December 27, 2026)<br>
+- The hub page and the CAC's list of notices were checked in the author's browser on 27 December 2026. The latest is Attachment 14, and there is no generative-AI filing notice after 20 November 2026. No rows were added
+- The notices for Attachments 1 and 4–10 were confirmed on the CAC's pages and recorded in `sources[].notice` (Section 3). No individual notices were found for Attachments 2 and 3. Only the registrations in Attachment 8 disagree with the notice's count of new entries, recorded as `COUNT_MISMATCH_WITH_NOTICE`
+- The separate notice of 15 July 2026 (seven on-device services) was added to `separate_notices`. The numbers, names, entities, filing numbers and filing dates in its image match Nos. 1–7 in Attachment 13
+- The jurisdiction distribution in Chapter 4 was counted from `registry.json` by script
+- The work and checks were done by an AI agent (Claude). The author's spot check takes place before committing
+- Next to check: the notice for November–December 2026 (Attachment 15)

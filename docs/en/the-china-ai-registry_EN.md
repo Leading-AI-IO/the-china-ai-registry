@@ -169,6 +169,8 @@ Chapter 6 reads the audited annual results of listed AI labs. Revenue growth, gr
 
 (Added on November 6, 2026)<br/>
 On October 26, 2026, Anthropic filed a public registration statement (Form S-1) with the US Securities and Exchange Commission. OpenAI, as far as this book has confirmed, has filed only confidentially.<br/>
+(Corrected on December 27, 2026)<br/>
+The next sentence is wrong. The notes to the financial statements in the S-1 contain a table that separates cost of revenue from R&D. Anthropic listed in November 2026. See the correction and addendum in Chapter 6.<br/>
 Anthropic's S-1, however, presents expenses by nature ("Compute and infrastructure," "Personnel" and so on), and this book could not read a split between cost of sales and R&D from it. The details are in the addendum to Chapter 6.
 
 And one method underpins all of this.
@@ -431,6 +433,15 @@ The three on-device services announced separately on September 23 appear in Atta
 There is one change to filing information: the filing entity of No. 218, 可灵 (Kling), is listed as 北京可灵科技有限公司(原为北京快手科技有限公司) — Beijing Kling Technology, formerly Beijing Kuaishou Technology — with a change date of 2026/10/30.<br/>
 **The registry now publishes changes as well as additions.** This book's data does not rewrite the original row; the change is recorded in a separate table (`docs/DATA_SPEC_en.md`). The industry and jurisdiction distributions in Chapter 4 have not yet been recounted.
 
+(Added on December 27, 2026)<br/>
+This book checked the CAC hub page on December 27, 2026. The latest attachment is still Attachment 14, and the CAC's list of notices shows no generative-AI filing notice after November 20, 2026. **No rows were added to the registry in this version.**<br/>
+Instead, this book confirmed the notices for Attachments 1–10 on the CAC's pages and compared the counts they state with the rows in the attachments. No individual notices were found for Attachments 2 and 3.<br/>
+Only one count of new entries does not match: registrations in Attachment 8 (September–October 2025). The notice states 35 new registrations; the attachment has 43 rows. The cumulative figure of 306 matches the attachment, and the 330 registrations stated in the annual notice for 2025 match the rows of Attachments 5–9 combined.<br/>
+For Attachment 6 (April–June 2025), press reports at the time gave 74 new registrations, but the notice page now states 77, which matches the attachment.<br/>
+One more point: the three on-device services of September 23 were not the first to be announced separately. On July 15, 2026, the CAC had separately announced seven, including Apple Intelligence (Apple智能). They appear in Attachment 13's on-device table as Nos. 1–7.<br/>
+In the image attached to the September 23 notice, the filing date of all three services is September 22, 2026, one day earlier than in Attachment 14. **Even the authorities' own documents can disagree on counts and dates.** This book's data keeps the attachment's values and records the discrepancies.<br/>
+On anthropomorphic interaction, the Interim Measures for the Administration of AI Anthropomorphic Interaction Services (人工智能拟人化互动服务管理暂行办法; this book's translation) were promulgated on April 10, 2026 and took effect on July 15. The notice does not say how they relate to the new table in Attachment 14.
+
 ## Comprehensive, but Not Machine-Readable
 
 Having set out the registry's usefulness, its limits are recorded here as well.
@@ -489,6 +500,19 @@ And the CAC table **has no column for reconciling legal entities.**
    <https://www.cac.gov.cn/2026-09/23/c_1791913977404975.htm>
 6. IT Home（IT之家）, "Honor YOYO Claw, Xiaomi miclaw and StepFun Terminal AI: three on-device generative AI services for mobile phones pass CAC filing" (September 23, 2026) — source for the service names, providers and filing date of the three services. **Based on news reporting**<br/>
    <https://www.ithome.com/1/006/344.htm>
+
+(Added on December 27, 2026)<br/>
+7. Cyberspace Administration of China, notice of seven filed on-device generative AI services (July 15, 2026)<br/>
+   <https://www.cac.gov.cn/2026-07/15/c_1785861480767004.htm>
+8. Cyberspace Administration of China, filing notice for April–June 2025 (July 11, 2025)<br/>
+   <https://www.cac.gov.cn/2025-07/11/c_1753948489002783.htm>
+9. Cyberspace Administration of China, filing notice for September–October 2025 (November 11, 2025)<br/>
+   <https://www.cac.gov.cn/2025-11/11/c_1764585284364412.htm>
+10. Cyberspace Administration of China, annual filing notice for 2025 (January 9, 2026)<br/>
+   <https://www.cac.gov.cn/2026-01/09/c_1769688009588554.htm>
+11. Cyberspace Administration of China and four other departments, 人工智能拟人化互动服务管理暂行办法 (promulgated April 10, 2026; effective July 15, 2026)<br/>
+   <https://www.cac.gov.cn/2026-04/10/c_1777558395078289.htm>
+12. The URLs and counts of the notices for Attachments 1 and 4–10 are all in `data/sources.csv`
 
 <br/>
 
@@ -715,6 +739,11 @@ Rows carrying this jurisdiction have filing numbers that begin, without exceptio
 This gives the criterion an important property.<br/>
 The author does not have to judge whether a given company is state-owned. **The authorities' numbering rule has already decided.**
 
+(Added on December 27, 2026)<br/>
+Counted through Attachment 14, this rule has exceptions. All 16 rows under 国资委 still have filing numbers beginning with `ZhongYangQiYe-`. But **not every filing by a central enterprise falls under 国资委.**<br/>
+TravelSky (中国民航信息网络) is filed under 国资委 at No. 394 and under Beijing at No. 738. China Tower (中国铁塔) is under 国资委 at No. 802 and under Beijing at Nos. 1063 and 1064. China Telecom (中国电信集团), No. 1201, is also under Beijing.<br/>
+The 16 filings under 国资委 are therefore not all the filings by central enterprises. The notices do not say when 国资委 is used.
+
 ---
 
 ## Backbone Infrastructure ── Eleven Central State-Owned Enterprises
@@ -846,6 +875,43 @@ National research institutions likewise.
 
 ---
 
+### Rows added in Attachments 13 and 14 (July–October 2026)
+
+(Added on December 27, 2026)<br/>
+The tables above were selected from rows up to Attachment 12. Attachments 13 and 14 added 246 filings and 357 registrations. New rows in the same sectors include the following.
+
+| Sector | No. | Model name | Filing entity |
+| --- | --- | --- | --- |
+| Manufacturing | 997 | 能碳管控大模型 | 河北永洋特钢集团有限公司 (Hebei Yongyang Special Steel) |
+| Manufacturing | 998 | 新兴铸管新工安全培训大模型 | 新兴铸管股份有限公司 (Xinxing Ductile Iron Pipes) |
+| Manufacturing | 1025 | 云鼎矿山行业大模型 | 云鼎科技股份有限公司 (Yunding Technology) |
+| Manufacturing | 1157 | 佰慧AI | 秦皇岛佰工钢铁有限公司 |
+| Robotics | 1047 | 行者具身智能模型 | 深圳市优必选科技股份有限公司 (UBTECH Robotics) |
+| Robotics | 1085 | UnifoLM机器人统一大模型 | 宇树科技股份有限公司 (Unitree Robotics) |
+| Utilities and transport | Reg. 857 | AI公文写作 | 沈阳水务集团有限公司 (Shenyang Water Group) |
+| Utilities and transport | Reg. 922 | 地铁侠智能客服 | 南京地铁运营有限责任公司 (Nanjing Metro) |
+| Utilities and transport | Reg. 942 | AI+电力惠民智能体 | 云南电网有限责任公司玉溪供电局 (Yunnan Power Grid, Yuxi) |
+| Public administration | 1061 | 水信息大模型 | 水利部信息中心 (Information Center, Ministry of Water Resources) |
+| Public administration | 1115 | 上海市政务数智底座 | 上海市大数据中心 (Shanghai Big Data Center) |
+| Public administration | Reg. 661 | 江苏省医保垂直大模型 | 江苏省医疗保险基金管理中心 |
+| Healthcare | Reg. 599 | Dr.GDCDC免疫规划大模型 | 广东省疾病预防控制中心 (Guangdong Provincial CDC) |
+| Healthcare | Reg. 658 | 糖仁医·DiaMind | 江苏省人民医院 (Jiangsu Province Hospital) |
+| Finance | Reg. 605 | 智能银行管家小招 | 招商银行股份有限公司 (China Merchants Bank) |
+| Finance | Reg. 893 | 广发银行AI智能助理 | 广发银行股份有限公司 (China Guangfa Bank) |
+| Finance | Reg. 886 | 中泰仓颉大模型 | 中泰证券股份有限公司 (Zhongtai Securities) |
+| Culture | Reg. 821 | 上海博物馆AI智能客服 | 上海博物馆 (Shanghai Museum) |
+| Culture | Reg. 838 | 上图AI助手 | 上海图书馆 (Shanghai Library) |
+| Education and research | 1062 | 基石 | 北京航空航天大学 (Beihang University) |
+| Education and research | 1161 | UIBE-GE | 对外经济贸易大学 (University of International Business and Economics) |
+| Education and research | Reg. 836 | 师说教师教育 | 华中师范大学 (Central China Normal University) |
+| Education and research | Reg. 953 | 思源轻量化多模态大模型 | 厦门大学 (Xiamen University) |
+
+Finance appears here for the first time in this book: banks, securities firms and insurers are on the registration list.<br/>
+Museums and libraries have also registered in their own names.<br/>
+The names and entities in this table are copied from the registry. What the services are used for has not been confirmed beyond what their names say.
+
+---
+
 ## The Layer That Appears in Articles, and the Layer That Does Not
 
 Placed on a single sheet, it looks like this.
@@ -936,6 +1002,29 @@ For the 423 entries numbered 189–611, the counts by jurisdiction are as follow
 
 And SASAC ranks ninth with 9.<br/>
 A supervisory category sits in parallel with geographic ones. The rule that central enterprises do not belong to a province is visible directly in the tabulation.
+
+(Added on December 27, 2026)<br/>
+The distribution by jurisdiction has been recounted with the data joined through Attachment 14.
+
+| Jurisdiction | Nos. 1–1,234 | of which Nos. 612–1,234 | Registrations 1–955 |
+| --- | --- | --- | --- |
+| Beijing | 322 | 159 | 246 |
+| Guangdong | 224 | 118 | 108 |
+| Shanghai | 204 | 98 | 259 |
+| Zhejiang | 119 | 68 | 17 |
+| Jiangsu | 111 | 60 | 142 |
+| Shandong | 57 | 31 | 11 |
+| Hebei | 33 | 22 | 22 |
+| Sichuan | 28 | 12 | 11 |
+| Fujian | 17 | 11 | 13 |
+| **SASAC (国资委)** | 16 | 4 | 0 |
+| Others | 103 | 40 | 126 |
+| Total | 1,234 | 623 | 955 |
+
+**The top five jurisdictions account for 980 filings, or 79.4%.** By serial number, the share was 85.6% for Nos. 1–188, 74.7% for Nos. 189–611 and 80.7% for Nos. 612–1,234: it fell, then rose again.<br/>
+Zhejiang has overtaken Jiangsu for fourth place. SASAC ranks tenth with 16; Attachments 13 and 14 add no new rows under it.<br/>
+Registrations are ordered differently. Shanghai leads with 259, ahead of Beijing's 246. Shanghai, Beijing, Jiangsu, Guangdong and Yunnan account for 82.0%. Registration is handled by local cyberspace offices, and the registry cannot show whether regional differences reflect the number of companies or the way registrations are handled.<br/>
+The 10 on-device filings and the 1 anthropomorphic-interaction filing are not included in this table.
 
 ### References
 
@@ -1029,6 +1118,11 @@ The CAC notice of September 23, 2026 (see the addendum to Chapter 1) includes "�
 The provider's name differs from that of the entity filed at No. 35 (StepFun, 上海阶跃星辰智能科技). This book has not confirmed the relationship between the two. Nor can the notice tell us whether the "StepFun phone" is the same device as STEPX Neo.<br/>
 A filing shows that the provision of a service has been notified to the authorities. It does not show shipments or sales. This book therefore continues not to state that STEPX Neo **shipped.**
 
+(Added on December 27, 2026)<br/>
+STEPX Neo was formally launched on October 13, 2026 and went on sale on October 16 at CNY 3,999, according to several Chinese news reports. **This book had missed the start of sales when it wrote the addendum of November 6.**<br/>
+This book now states that STEPX Neo **went on sale.** It has not confirmed the number of units sold. Nor has it reached the company's own material, so the start of sales is recorded as based on news reporting.<br/>
+The reports name the seller as 阶跃终端 (the device business behind the STEPX brand), which overlaps with "阶跃终端 AI" and "阶跃手机" in the CAC notice. This book has not, however, reached any document stating that the "阶跃手机" on file is STEPX Neo.
+
 ## Training Chips Are Unknown for Most Companies
 
 This book attempted to identify the chips each company used for training.<br/>
@@ -1062,6 +1156,12 @@ This book does not adopt that statement.
    <https://www.cac.gov.cn/2026-09/23/c_1791913977404975.htm>
 6. IT Home（IT之家）, "Honor YOYO Claw, Xiaomi miclaw and StepFun Terminal AI: three on-device generative AI services for mobile phones pass CAC filing" (September 23, 2026) — source for the provider, device and filing date of "阶跃终端 AI". **Based on news reporting**<br/>
    <https://www.ithome.com/1/006/344.htm>
+
+(Added on December 27, 2026)<br/>
+7. ZOL (中关村在线), report on the launch of STEPX Neo (October 13, 2026). **Based on news reporting**<br/>
+   <https://mobile.zol.com.cn/1260/12602192.html>
+8. CNMO (手机中国), report on the start of STEPX Neo sales (October 16, 2026, on Tencent News). **Based on news reporting**<br/>
+   <https://news.qq.com/rain/a/20261016A02XJR00>
 
 <br/>
 
@@ -1339,10 +1439,36 @@ Expenses are presented by nature, not by function.
 | Total | US$12,645m | US$16,979m |
 
 The operating loss for H1 2026 was US$693 million. The net loss was US$80,748 million, most of it (US$72,388 million) from changes in the fair value of convertible notes and similar instruments.<br/>
+(Corrected on December 27, 2026)<br/>
+The next two sentences are wrong. **Note 8** to the financial statements in the S-1 contains a table of expenses by function, with cost of revenue and R&D shown separately, and **Note 2** splits revenue into consumption-based and subscription-based. This book looked only at the face of the income statement and missed both notes. The correct figures are in the last addendum of this section.<br/>
 The S-1 defines "compute" as the computational processing resources used to train and run AI models. In the parts this book read, however, it found no split of compute cost between training and inference, no cost of revenue or gross margin, and no breakdown of revenue between API and subscriptions.<br/>
 **The split this chapter read in MiniMax and Zhipu AI (Z.ai) — training to R&D, inference to cost of sales — cannot be read from Anthropic's S-1.**<br/>
 OpenAI announced in June 2026 that it had filed an S-1 confidentially. As of November 6, 2026, this book has not reached a public version.<br/>
 **The asymmetry of disclosure has moved from "whether there is disclosure" to "whether the disclosure answers the same question."** The figure above is kept as the state of affairs at the end of August 2026.
+
+(Added on December 27, 2026)<br/>
+Anthropic published its final prospectus (Form 424B4), dated November 18, 2026, and listed on Nasdaq in the United States. The offering price was US$83 per share. The prospectus adds figures for the nine months to September 30, 2026.
+
+| Expenses by function (Note 8) | FY2025 | H1 2026 | Jan–Sep 2026 |
+| --- | --- | --- | --- |
+| Revenue | US$4,585m | US$16,286m | US$33,242m |
+| Cost of revenue | US$2,773m | US$2,380m | US$4,812m |
+| Research and development | US$6,338m | US$9,741m | US$19,240m |
+| Sales and marketing | US$911m | US$3,808m | US$6,619m |
+| Bartz settlement | US$1,500m | — | — |
+| General and administrative | US$1,123m | US$1,050m | US$3,831m |
+| Total | US$12,645m | US$16,979m | US$34,502m |
+| **R&D ÷ cost of revenue** | **2.3x** | **4.1x** | **4.0x** |
+
+According to Note 8, nearly all of cost of revenue is compute and infrastructure for serving customers, while R&D consists mainly of compute for model development, research and internal use, along with personnel.<br/>
+**Training to R&D, inference for customers to cost of revenue: the split this chapter read in MiniMax and Zhipu AI (Z.ai) holds at Anthropic too.**<br/>
+The company does not state a gross margin. Calculated from revenue and cost of revenue, it is 39.5% for fiscal 2025 and 85.5% for January–September 2026. These figures cannot, however, be set beside MiniMax's gross margin to rank the companies. Anthropic records the compute used to serve free users under sales and marketing, not cost of revenue. This book has not confirmed where the two Chinese companies record the same cost.<br/>
+Revenue was US$26,306 million consumption-based and US$6,936 million subscription-based (January–September 2026).<br/>
+In the three months from July to September 2026, compute and infrastructure cost US$9,863 million against revenue of US$16,956 million. The operating result went from a profit of US$974 million in April–June back to a loss of US$567 million.
+
+As of December 26, 2026, this book has still not reached a public S-1 for OpenAI.<br/>
+MiniMax and Zhipu have announced no new results since November 6, 2026. Their next will be the annual results for fiscal 2026.<br/>
+**On the American side, there is now one company whose disclosure answers the same question.** Two Chinese labs and one American lab are listed. "America Not" in this chapter's title describes the position at the end of August 2026.
 
 ### References
 
@@ -1363,6 +1489,10 @@ OpenAI announced in June 2026 that it had filed an S-1 confidentially. As of Nov
    <https://www.sec.gov/Archives/edgar/data/0002130357/000162828026067168/anthropicpbc-sx1.htm>
 8. InvestmentNews, "OpenAI files IPO registration, but don't expect market debut to be imminent" (June 8, 2026) — source for OpenAI's confidential S-1 filing. **Based on news reporting**<br/>
    <https://www.investmentnews.com/equities/openai-files-ipo-registration-but-dont-expect-market-debut-to-be-imminent/266930>
+
+(Added on December 27, 2026)<br/>
+9. Anthropic, PBC, "Form 424B4" (final prospectus, dated November 18, 2026); expenses by function are in Note 8 and the revenue split in Note 2 to the financial statements<br/>
+   <https://www.sec.gov/Archives/edgar/data/2130357/000162828026074944/anthropicpbc-424b4.htm>
 
 <br/>
 
@@ -1480,6 +1610,10 @@ The appendix lists and the jurisdiction distribution in Chapter 4 will be recoun
 In this version, following the "Listed company results disclosed" row of the table, this book has added to Chapter 6 the H1 2026 interim announcements of MiniMax and Zhipu AI (Z.ai), the original of Zhipu's fiscal 2025 annual results announcement, and Anthropic's S-1.<br/>
 As of November 6, 2026, the CAC notice covering September–October 2026 has not been published. Joining Attachment 13 onward and recounting Chapter 4 will follow that notice.
 
+(Added on December 27, 2026)<br/>
+In this version, the industry cases and the jurisdiction distribution in Chapter 4 have been recounted with the data through Attachment 14. Chapter 6 adds Anthropic's final prospectus and corrects the statement on its S-1.<br/>
+The CAC's next notice (November–December 2026) has not been published as of December 27, 2026.
+
 ### References
 
 This chapter reorganises primary sources already presented in Chapters 1 through 6 and introduces no new ones. The basis for each axis corresponds as follows.
@@ -1534,6 +1668,32 @@ For companies with China operations, the registry is a more direct resource.
 
 **Six foreign subsidiaries have in fact filed.**
 
+(Corrected on December 27, 2026)<br/>
+"Six" is an undercount. At least nine had filed by Attachment 12: Mercedes-Benz (No. 608), Volvo Cars (610) and Amway (611) are in Attachment 8. Tesla also has a second filing, No. 609.<br/>
+Attachments 13 and 14 add SAP, ZEISS, Casio, Ford and Ingka Centres (the shopping-centre company of Ingka Group, which operates IKEA stores). The on-device table includes Apple and Samsung. That makes **at least 16 companies.**
+
+| Attachment | No. | Model name | Filing entity |
+| --- | --- | --- | --- |
+| 8 | 608 | 奔驰虚拟助手 | 梅赛德斯-奔驰（中国）汽车销售有限公司 (Mercedes-Benz) |
+| 8 | 609 | 特斯拉xBot客户服务 | 特斯拉（上海）有限公司 (Tesla) |
+| 8 | 610 | 小沃智能助手 | 沃尔沃汽车销售（上海）有限公司 (Volvo Cars) |
+| 8 | 611 | 安利AI助手 | 安利（中国）日用品有限公司 (Amway) |
+| 13 | 1006 | SAP 商业 AI | 思爱普（中国）有限公司 (SAP) |
+| 13 | 1007 | 宜家多模态智能助手 | 宜家电子商务(中国)有限公司 (IKEA) |
+| 13 | 1008 | 蔡司智能客服 | 卡尔蔡司（上海）管理有限公司 (ZEISS) |
+| 13 | 1050 | 安利社群AI数据分析助手 | 安利（中国）日用品有限公司 (Amway) |
+| 14 | 1116 | 卡西欧启慧教育 | 卡西欧（中国）贸易有限公司 (Casio) |
+| 14 | 1117 | 福特AI智能助手 | 福特汽车（中国）有限公司 (Ford) |
+| 14 | 1118 | 荟聚AI客服助手 | 上海英格卡购物中心有限公司 (Ingka Centres) |
+| 14 | 1162 | BMW-AI智绘 | 宝马（中国）汽车贸易有限公司 (BMW) |
+| 13 | On-device 1 | Apple智能 | 苹果技术开发（上海）有限公司 (Apple) |
+| 13 | On-device 6 | 盖乐世AI | 三星（中国）投资有限公司 (Samsung) |
+
+This count comes from searching company names and is not exhaustive; the registry has no column showing whether a company is foreign-owned.<br/>
+Within what this book checked, the only Chinese subsidiary of a Japanese company was Casio (卡西欧（中国）贸易有限公司, No. 1116).
+
+The next table lists the six companies given in the first edition.
+
 | No. | Model name | Filing entity |
 | --- | --- | --- |
 | 674 | 小禹 (Xiaoyu) | 西门子（中国）有限公司 (Siemens China) |
@@ -1566,6 +1726,8 @@ The figures read in Chapter 6 have another use.
 **Teaching material for the unit economics of an AI business, in audited real figures, is scarce.** Outside these two companies, this book could not reach any.
 
 OpenAI and Anthropic are both private. There is no statutory disclosure of revenue breakdown, gross margin, or compute cost structure.<br/>
+(Corrected on December 27, 2026)<br/>
+The previous line no longer holds for Anthropic, which listed in November 2026 and discloses cost of revenue and R&D (see the addendum to Chapter 6).<br/>
 MiniMax (HKEX 00100), by contrast, publishes audited annual results.
 
 Of the structures readable there, the most practically important is this.
@@ -1599,6 +1761,8 @@ There is no single template called "the AI company business model."<br/>
 As the addendum to Chapter 6 shows, in Zhipu AI (Z.ai)'s H1 2026 interim announcement 86.5% of revenue came from cloud deployment (open platform and API), and on-premise deployment fell to 13.5%.<br/>
 The two paths are not fixed choices. Even after listing, a company can switch within six months.<br/>
 The lesson that compute cost is split between cost of sales and R&D, on the other hand, holds in both companies' interim announcements (R&D was 3.1 times cost of sales at MiniMax and 3.0 times at Zhipu).<br/>
+(Corrected on December 27, 2026)<br/>
+The next sentence is wrong. Note 8 to the S-1 separates cost of revenue from R&D, and in January–September 2026 R&D was 4.0 times cost of revenue. **The lesson that compute cost is recorded in two places holds for Anthropic too** (see the addendum to Chapter 6).<br/>
 Anthropic published its S-1 on October 26, 2026, but its expenses are presented by nature, and this book could not read this split from it.
 
 ---
@@ -1688,6 +1852,10 @@ This book confirmed the report through a secondary source summarising the Reuter
 On item 1: this book has reached the original of Zhipu AI (Z.ai)'s annual results announcement for fiscal 2025 (March 31, 2026; auditor KPMG). The addendum to Chapter 6 checks the reported figures against the original. Item 1 is now reached.<br/>
 On item 6: as of November 6, 2026, this book has still not reached the exchange's disclosure documents or an announcement from the company.
 
+(Added on December 27, 2026)<br/>
+On item 5: this book has reached the CAC notice of July 11, 2025. The cumulative figures as of June 30, 2025 were 439 filings and 236 registrations (see the addendum to Chapter 1). Item 5 is now reached.<br/>
+On item 6: as of December 26, 2026, this book has not reached a public prospectus for Moonshot AI. The listing is reported to be targeted for January–March 2027 (from secondary sources citing Bloomberg).
+
 ## Why "World First" Is Not Written Here
 
 In preparing this book, three research engines were asked whether a work exists that structures Layers 1 through 5 within a single framework.
@@ -1732,6 +1900,9 @@ Finally, the central proposition once more.
 
 (Added on October 18, 2026)<br/>
 As of August 31, 2026: 1,112 services. 731 applications. Thirteen delta lists.
+
+(Added on December 27, 2026)<br/>
+As of October 31, 2026: 1,245 services. 955 applications. Fourteen delta lists.
 
 All of these are administrative forms.<br/>
 And China's AI industry is counted, recorded and published within those forms.

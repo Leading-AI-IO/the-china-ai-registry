@@ -5,8 +5,8 @@
   },
   "repository": "https://github.com/Leading-AI-IO/the-china-ai-registry",
   "license": "CC BY 4.0",
-  "version": "1.3",
-  "snapshot_date": "2026-11-22",
+  "version": "1.4",
+  "snapshot_date": "2026-12-27",
   "scope": {
     "ja": "中国の国家互联网信息办公室（CAC）が公告した「生成式人工智能服务已备案（和已登记）信息」の附件（差分名簿）に記載された、すべての行。序号の系列ごとに1つの表として収める（備案、端末側の備案、擬人化された対話の備案、登記、備案の変更）。附件のPDFに書かれている行だけを収め、報道・地方の網信部門の発表・企業の発表からは行を起こさない。連結した附件の行は、例外なくすべて収める。",
     "en": "Every row listed in the attachments (delta lists) to the notices 'Generative AI services filed (and registered)' published by the Cyberspace Administration of China (CAC). Each serial-number series is kept as its own table (filings, on-device filings, anthropomorphic-interaction filings, registrations, filing changes). Only rows printed in an attachment PDF are admitted; no row is created from press reports, provincial cyberspace offices, or company announcements. Every row of a connected attachment is admitted without exception."
@@ -376,7 +376,16 @@
       },
       "file_name": "生成式人工智能服务已备案信息（2024年4月）.pdf",
       "retrieved": "2026-08-28",
-      "notice": null,
+      "notice": {
+        "url": "https://www.cac.gov.cn/2024-04/02/c_1713729983803145.htm",
+        "date": "2024-04-02",
+        "title": "国家互联网信息办公室关于发布生成式人工智能服务已备案信息的公告",
+        "stated": {},
+        "note": {
+          "ja": "（2026年12月27日追記）附件のハブページそのものが、附件1の公告である。本文に件数は書かれていない。「定期的にまとめて更新し、別途の公告は行わない」とも書かれており、附件2・3に対応する個別の公告を、本書は見つけていない。",
+          "en": "(Added 27 December 2026) The hub page itself is the notice for Attachment 1; its text gives no counts. It also says the list will be updated periodically without separate notices, and this registry has found no individual notices for Attachments 2 and 3."
+        }
+      },
       "observations": [],
       "file_sha256": "329eb680eeb7ef69002a06b5eebe423abb4ced27fa922414c1941e933f28965e",
       "pages": 5,
@@ -575,7 +584,20 @@
       },
       "file_name": "生成式人工智能服务已备案和已登记信息（2025年1月）.pdf",
       "retrieved": "2026-08-28",
-      "notice": null,
+      "notice": {
+        "url": "https://www.cac.gov.cn/2025-01/08/c_1738034725920930.htm",
+        "date": "2025-01-08",
+        "title": "国家互联网信息办公室关于发布2024年生成式人工智能服务已备案信息的公告",
+        "stated": {
+          "cumulative_filings": 302,
+          "cumulative_registrations": 105,
+          "as_of": "2024-12-31"
+        },
+        "note": {
+          "ja": "（2026年12月27日追記）2024年の年間の公告である。附件4だけの新規件数は書かれていない。公告は「2024年に新たに238件」と書くが、台帳で備案時間が2024年の行は241行ある（序号1〜302のうち、2023年の行は61行）。累計302件は、附件4の最後の序号と一致する。",
+          "en": "(Added 27 December 2026) An annual notice for 2024; it gives no new count for Attachment 4 alone. It states 238 new filings in 2024, while 241 rows in the registry carry a 2024 filing date (61 of Nos. 1–302 carry a 2023 date). The cumulative 302 matches the last serial number of Attachment 4."
+        }
+      },
       "observations": [],
       "file_sha256": "14fc7e5da18593d0378b82737f52e36aaf1f4b13966b6781ae53ed2b1c3c4b8c",
       "pages": 6,
@@ -644,7 +666,20 @@
       },
       "file_name": "生成式人工智能服务已备案和已登记信息（2025年3月）.pdf",
       "retrieved": "2026-08-28",
-      "notice": null,
+      "notice": {
+        "url": "https://www.cac.gov.cn/2025-04/08/c_1745817775881843.htm",
+        "date": "2025-04-08",
+        "title": "关于发布生成式人工智能服务已备案信息的公告（2025年1月至3月）",
+        "stated": {
+          "cumulative_filings": 346,
+          "cumulative_registrations": 159,
+          "as_of": "2025-03-31"
+        },
+        "note": {
+          "ja": "（2026年12月27日追記）公告本文は累計だけを書いており、この期の新規件数は書いていない。",
+          "en": "(Added 27 December 2026) The notice gives cumulative figures only, with no new count for the period."
+        }
+      },
       "observations": [],
       "file_sha256": "aa88d0285972136a6071b143d9857783bf0fcc39c6f02d7a13e4608a65910c8a",
       "pages": 7,
@@ -709,7 +744,22 @@
       "pdf_title": "生成式人工智能服务已备案信息（2025年4月至6月）",
       "file_name": "生成式人工智能服务已备案和已登记信息（2025年6月）.pdf",
       "retrieved": "2026-08-28",
-      "notice": null,
+      "notice": {
+        "url": "https://www.cac.gov.cn/2025-07/11/c_1753948489002783.htm",
+        "date": "2025-07-11",
+        "title": "关于发布生成式人工智能服务已备案信息的公告（2025年4月至6月）",
+        "stated": {
+          "new_filings": 93,
+          "new_registrations": 77,
+          "cumulative_filings": 439,
+          "cumulative_registrations": 236,
+          "as_of": "2025-06-30"
+        },
+        "note": {
+          "ja": "（2026年12月27日追記）2026年12月27日に確認した公告ページの件数。登記は新規77件・累計236件で、附件6の行数・最後の序号と一致する。2025年7月11日の報道は、登記を新規74件・累計233件と伝えていた。公告ページのHTMLには発行日時として2025年9月26日が記録されており、公表後に更新された可能性があるが、変更の内容は確認できない。",
+          "en": "(Added 27 December 2026) Figures on the notice page as read on 27 December 2026: 77 new and 236 cumulative registrations, matching the rows and last serial number of Attachment 6. Press reports of 11 July 2025 gave 74 new and 233 cumulative. The HTML of the page records a publication time of 26 September 2025, so the page may have been updated after release; what changed cannot be confirmed."
+        }
+      },
       "observations": [],
       "file_sha256": "b122d449e66f0766abce9411afbacde37fea5654ff6adadb04e0a8ebca71529d",
       "pages": 7,
@@ -774,7 +824,18 @@
       "pdf_title": "生成式人工智能服务已备案信息（2025年7月至8月）",
       "file_name": "附件7：生成式人工智能服务已备案和已登记信息（2025年8月）.pdf",
       "retrieved": "2026-08-28",
-      "notice": null,
+      "notice": {
+        "url": "https://www.cac.gov.cn/2025-09/10/c_1759222982377536.htm",
+        "date": "2025-09-10",
+        "title": "关于发布生成式人工智能服务已备案信息的公告（2025年7月至8月）",
+        "stated": {
+          "new_filings": 99,
+          "new_registrations": 27,
+          "cumulative_filings": 538,
+          "cumulative_registrations": 263,
+          "as_of": "2025-08-31"
+        }
+      },
       "observations": [],
       "file_sha256": "7679cdd10810f0cd49f732c04372b979e44fdeecec6d2ad69f9d7157ec7c244c",
       "pages": 6,
@@ -843,8 +904,29 @@
       },
       "file_name": "生成式人工智能服务已备案和已登记信息（2025年10月）.pdf",
       "retrieved": "2026-08-28",
-      "notice": null,
-      "observations": [],
+      "notice": {
+        "url": "https://www.cac.gov.cn/2025-11/11/c_1764585284364412.htm",
+        "date": "2025-11-11",
+        "title": "关于发布生成式人工智能服务已备案信息的公告（2025年9月至10月）",
+        "stated": {
+          "new_filings": 73,
+          "new_registrations": 35,
+          "cumulative_filings": 611,
+          "cumulative_registrations": 306,
+          "as_of": "2025-11-01"
+        }
+      },
+      "observations": [
+        {
+          "code": "COUNT_MISMATCH_WITH_NOTICE",
+          "table": "registrations",
+          "note": {
+            "ja": "公告本文の新規の登記は35件、附件の行数は43行。累計306件は附件の最後の序号と一致する。2025年の年間の公告が書く新規の登記330件は、附件5〜9の行数の合計（54＋77＋27＋43＋129）と一致する",
+            "en": "The notice states 35 new registrations; the attachment has 43 rows. The cumulative 306 matches the last serial number. The 330 new registrations stated in the annual notice for 2025 equal the rows of Attachments 5–9 (54+77+27+43+129)"
+          },
+          "recorded": "2026-12-27"
+        }
+      ],
       "file_sha256": "da25c95c73b2b1f51325918f4503f1ea4cabfc7f874943965bb1d3077d45ac59",
       "pages": 5,
       "extractor": {
@@ -908,7 +990,20 @@
       "pdf_title": "生成式人工智能服务已备案信息（2025年11月至12月）",
       "file_name": "生成式人工智能服务已备案和已登记信息（2025年12月）.pdf",
       "retrieved": "2026-08-28",
-      "notice": null,
+      "notice": {
+        "url": "https://www.cac.gov.cn/2026-01/09/c_1769688009588554.htm",
+        "date": "2026-01-09",
+        "title": "国家互联网信息办公室关于发布2025年生成式人工智能服务已备案信息的公告",
+        "stated": {
+          "cumulative_filings": 748,
+          "cumulative_registrations": 435,
+          "as_of": "2025-12-31"
+        },
+        "note": {
+          "ja": "（2026年12月27日追記）2025年の年間の公告である。新規は年間で備案446件・登記330件と書かれ、附件5〜9の行数の合計と一致する。附件9だけの新規件数は書かれていない。",
+          "en": "(Added 27 December 2026) An annual notice for 2025. It states 446 new filings and 330 new registrations for the year, matching the rows of Attachments 5–9 combined; it gives no new count for Attachment 9 alone."
+        }
+      },
       "observations": [],
       "file_sha256": "1c102e5630b92e81e3feb4e67bf716d6070cc5ccf02ec7eb3b9b0da07eec3a34",
       "pages": 13,
@@ -973,7 +1068,18 @@
       "pdf_title": "生成式人工智能服务已备案信息（2026年1月至2月）",
       "file_name": "生成式人工智能服务已备案和已登记信息（2026年2月）.pdf",
       "retrieved": "2026-08-28",
-      "notice": null,
+      "notice": {
+        "url": "https://www.cac.gov.cn/2026-03/17/c_1775482074695536.htm",
+        "date": "2026-03-17",
+        "title": "关于发布生成式人工智能服务已备案信息的公告（2026年1月至2月）",
+        "stated": {
+          "new_filings": 48,
+          "new_registrations": 46,
+          "cumulative_filings": 796,
+          "cumulative_registrations": 481,
+          "as_of": "2026-02-28"
+        }
+      },
       "observations": [],
       "file_sha256": "1c6dca73b3de14bf20a25f80513b7122e52330ccc76b6873c2a8b47f58062327",
       "pages": 4,
@@ -1391,16 +1497,26 @@
       "title": "关于发布3款提供手机端侧生成式人工智能服务已备案信息的公告",
       "status": "admitted_in_attachment_14",
       "reason": {
-        "ja": "2ヶ月ごとの附件とは別の公告。内訳は画像で示され、序号がない。序号を持たない公告からは行を起こさない。3件が後の附件に序号つきで載った時点で、その附件の行として収める。\n\n（2026年11月22日追記）\n3件は附件14の端末側の備案の表に、序号8〜10（D0008〜D0010）として載った。備案時间はいずれも2026/9/23である。",
-        "en": "A notice separate from the bi-monthly attachments. Its details are shown as an image and carry no serial numbers. No row is created from a notice without serial numbers; the three services will be admitted as rows of a later attachment if they appear there with serial numbers.\n\n(Added 22 November 2026)\nThe three services appear in the on-device filings table of Attachment 14 as Nos. 8–10 (D0008–D0010), each with a filing date of 2026/9/23."
+        "ja": "2ヶ月ごとの附件とは別の公告。内訳は画像で示され、序号がない。序号を持たない公告からは行を起こさない。3件が後の附件に序号つきで載った時点で、その附件の行として収める。\n\n（2026年11月22日追記）\n3件は附件14の端末側の備案の表に、序号8〜10（D0008〜D0010）として載った。備案時间はいずれも2026/9/23である。\n\n（2026年12月27日訂正）\n画像の表には、公告の中だけの番号（1〜3）がある。「序号がない」は、附件の系列の序号がない、という意味である。画像を直接確認したところ、3件の备案时间は2026/9/22で、附件14の2026/9/23と1日違う。並び順も違う（公告はYOYO Claw・Xiaomi miclaw・阶跃终端 AI、附件はXiaomi miclaw・阶跃终端AI・YOYO Claw）。备案编号は一致する。台帳の値は、附件のまま変えない。",
+        "en": "A notice separate from the bi-monthly attachments. Its details are shown as an image and carry no serial numbers. No row is created from a notice without serial numbers; the three services will be admitted as rows of a later attachment if they appear there with serial numbers.\n\n(Added 22 November 2026)\nThe three services appear in the on-device filings table of Attachment 14 as Nos. 8–10 (D0008–D0010), each with a filing date of 2026/9/23.\n\n(Corrected 27 December 2026)\nThe table in the image does carry numbers (1–3), but they are internal to that notice; \"no serial numbers\" means no serial numbers of the attachment series. Read directly, the image gives a filing date of 2026/9/22 for all three, one day earlier than the 2026/9/23 in Attachment 14, and lists them in a different order. The filing numbers match. The registry keeps the attachment's values."
+      }
+    },
+    {
+      "date": "2026-07-15",
+      "url": "https://www.cac.gov.cn/2026-07/15/c_1785861480767004.htm",
+      "title": "关于发布7款提供手机端侧生成式人工智能服务已备案信息的公告",
+      "status": "admitted_in_attachment_13",
+      "reason": {
+        "ja": "（2026年12月27日追記）\n2ヶ月ごとの附件とは別の公告。「Apple智能」など端末側の7件を画像の表で示している。附件13の端末側の備案の表に、序号1〜7（D0001〜D0007）として載っており、名称・单位・备案编号・备案时间（2026/7/8）が一致する。v1.3ではこの公告を記録していなかった。",
+        "en": "(Added 27 December 2026)\nA notice separate from the bi-monthly attachments, showing seven on-device services, including Apple Intelligence (Apple智能), in an image. They appear in the on-device table of Attachment 13 as Nos. 1–7 (D0001–D0007) with the same names, entities, filing numbers and filing date (2026/7/8). v1.3 did not record this notice."
       }
     }
   ],
   "pending_checks": [
     {
       "id": "P2",
-      "ja": "附件1〜10の公告本文（日付・新規件数・累計）を、CACの公告ページで確認して sources.notice に記録する。現時点で記録しているのは附件11〜13だけである。報道（2025年7月11日・2025年11月11日）が伝える公告本文の登記の新規件数は、附件6で74件、附件8で35件であり、附件の行数（77行・43行）と合わない。公告本文を確認し、食い違いが公告本文のものなら COUNT_MISMATCH_WITH_NOTICE として sources に記録する。",
-      "en": "Record the notice bodies (date, new counts, cumulative totals) for attachments 1–10 from the CAC notice pages; only attachments 11–13 are recorded so far. Press reports (11 July 2025, 11 November 2025) give new registration counts of 74 for attachment 6 and 35 for attachment 8, which differ from the attachment row counts (77 and 43). Confirm against the notice bodies and, if the difference is in the notice itself, record it as COUNT_MISMATCH_WITH_NOTICE."
+      "ja": "附件1〜10の公告本文（日付・新規件数・累計）を、CACの公告ページで確認して sources.notice に記録する。現時点で記録しているのは附件11〜13だけである。報道（2025年7月11日・2025年11月11日）が伝える公告本文の登記の新規件数は、附件6で74件、附件8で35件であり、附件の行数（77行・43行）と合わない。公告本文を確認し、食い違いが公告本文のものなら COUNT_MISMATCH_WITH_NOTICE として sources に記録する。\n\n（2026年12月27日追記）\n附件1・4〜10の公告を、CACの公告ページで確認して記録した。附件2・3に対応する個別の公告は見つかっていない。附件6の登記は、現在の公告ページでは77件で、附件と一致した。附件8の登記は、公告35件・附件43行で食い違い、COUNT_MISMATCH_WITH_NOTICE として記録した。",
+      "en": "Record the notice bodies (date, new counts, cumulative totals) for attachments 1–10 from the CAC notice pages; only attachments 11–13 are recorded so far. Press reports (11 July 2025, 11 November 2025) give new registration counts of 74 for attachment 6 and 35 for attachment 8, which differ from the attachment row counts (77 and 43). Confirm against the notice bodies and, if the difference is in the notice itself, record it as COUNT_MISMATCH_WITH_NOTICE.\n\n(Added 27 December 2026)\nThe notices for Attachments 1 and 4–10 were confirmed on the CAC pages and recorded. No individual notices were found for Attachments 2 and 3. The current notice page for Attachment 6 gives 77 new registrations, matching the attachment. For Attachment 8 the notice gives 35 against 43 rows, recorded as COUNT_MISMATCH_WITH_NOTICE."
     }
   ],
   "filings": [
