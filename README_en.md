@@ -163,6 +163,9 @@ From v1.3, the joined registry is published as machine-readable data, transcribe
 (Added on November 22, 2026)<br>
 The same data is also published as a dataset on Hugging Face: [Leading-AI-IO/the-china-ai-registry](https://huggingface.co/datasets/Leading-AI-IO/the-china-ai-registry) (a copy of v1.3.1; this repository remains the canonical home). It loads with `datasets` as one subset per table.
 
+(Added on December 27, 2026)<br>
+The Hugging Face copy mentioned above has been updated to v1.4.
+
 The three filing tables sum to the CAC's cumulative filings (1,234 + 10 + 1 = 1,245). Filing changes are appended without rewriting the original filing rows.
 
 Only the author writes to the registry. CAC's hub page is checked about once a month, and any new attachment is connected.
@@ -188,6 +191,7 @@ Note that the opening line ("under 1%") requires no update as the denominator gr
 | — | 2026-11-22 | Published a copy of v1.3.1 as a dataset on Hugging Face (`Leading-AI-IO/the-china-ai-registry`). The data and text are unchanged; this repository remains canonical |
 | **v1.4** | 2026-12-27 | No new attachment (registry rows are the same as v1.3). Recounted the industry cases and jurisdiction distribution in Chapter 4 with Attachments 1–14. Confirmed the notices for Attachments 1 and 4–10 at source and recorded them in `sources`, with one mismatch in Attachment 8 registrations (35 in the notice, 43 rows). Recorded the separate notice of 15 July 2026 on seven on-device services. Corrections: the statement that cost of revenue and R&D cannot be read from Anthropic's S-1 (Chapter 6 and elsewhere), the count of six foreign companies (Chapter 8), and the start of STEPX Neo sales (Chapter 5). Added Anthropic's final prospectus dated 18 November 2026 to Chapter 6 |
 | — | 2026-12-27 | Recorded the DOI of v1.4 in `CITATION.cff`, the README and `llms.txt` (version DOI 10.5281/zenodo.25684145). A DOI is known only after the Release, so it is not contained in the archived files of the version |
+| — | 2026-12-27 | Updated the copy on Hugging Face (`Leading-AI-IO/the-china-ai-registry`) to v1.4. This repository remains canonical |
 
 ---
 
